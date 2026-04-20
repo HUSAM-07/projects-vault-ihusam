@@ -55,39 +55,58 @@ export default function Page() {
           </svg>
         </div>
 
-        <div className="relative mx-auto max-w-5xl px-6 py-20 sm:py-28">
-          <div className="flex flex-col items-start gap-10 sm:flex-row sm:items-center sm:justify-between">
-            <div className="max-w-lg space-y-6">
-              <div className="flex items-center gap-3">
-                <div className="h-px w-8 bg-primary" />
-                <span className="text-xs uppercase tracking-widest text-muted-foreground">
-                  Mohammed Husamuddin
-                </span>
-              </div>
-              <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">
-                Building things
-                <br />
-                <span className="text-primary">that solve problems.</span>
-              </h1>
-              <p className="text-sm leading-relaxed text-muted-foreground">
-                A collection of projects spanning AI tools, trading platforms,
-                developer utilities, and full-stack applications. Each one built
-                to ship, not to demo.
-              </p>
-              <div className="flex items-center gap-3 pt-2">
-                <Badge variant="outline" className="gap-1.5">
-                  <StatusDot status="live" />
-                  {liveCount} live
-                </Badge>
-                <Badge variant="outline" className="gap-1.5">
-                  <StatusDot status="active" />
-                  {activeCount} in development
-                </Badge>
-              </div>
-            </div>
-            <div className="flex-shrink-0">
-              <AnimatedMascot className="h-auto w-40 sm:w-48" />
-            </div>
+        {/* Centered hero content */}
+        <div className="relative mx-auto max-w-5xl px-6 pb-16 pt-20 sm:pb-20 sm:pt-28">
+          {/* Mascot above title */}
+          <div className="mb-8 flex justify-center">
+            <AnimatedMascot className="h-auto w-24 sm:w-32" />
+          </div>
+
+          {/* Display title */}
+          <h1 className="text-center text-5xl font-bold tracking-tight sm:text-7xl lg:text-8xl">
+            IDEAS THAT GOT
+            <br />
+            <span className="text-primary">OUT OF MY HEAD.</span>
+          </h1>
+
+          {/* Subtitle */}
+          <p className="mx-auto mt-8 max-w-xl text-center text-sm leading-relaxed text-muted-foreground">
+            Applied AI engineer. Compulsive builder. I make things because
+            waiting for someone else to build them is too slow.{" "}
+            <span className="text-foreground">
+              Trading tools, AI desks, university platforms, financial
+              visualizers
+            </span>{" "}
+            — each one started as a problem I couldn't stop thinking about.
+          </p>
+
+          {/* Status badges */}
+          <div className="mt-8 flex items-center justify-center gap-3">
+            <Badge variant="outline" className="gap-1.5">
+              <StatusDot status="live" />
+              {liveCount} live
+            </Badge>
+            <Badge variant="outline" className="gap-1.5">
+              <StatusDot status="active" />
+              {activeCount} in development
+            </Badge>
+          </div>
+        </div>
+
+        {/* Bottom metadata strip */}
+        <div className="relative border-t border-border/50">
+          <div className="mx-auto flex max-w-5xl items-center justify-between px-6 py-4">
+            <span className="text-xs uppercase tracking-widest text-muted-foreground">
+              Mohammed Husamuddin — Applied AI Engineer
+            </span>
+            <a
+              href="https://www.mohusam.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-xs text-muted-foreground transition-colors hover:text-primary"
+            >
+              mohusam.com &rarr;
+            </a>
           </div>
         </div>
       </section>
@@ -98,7 +117,7 @@ export default function Page() {
           <div className="flex items-center gap-3">
             <div className="h-px w-8 bg-primary" />
             <h2 className="text-xs uppercase tracking-widest text-muted-foreground">
-              Projects
+              The Work
             </h2>
           </div>
           <Link

@@ -3,8 +3,8 @@ import { AnimatedThemeToggler } from "@/components/ui/animated-theme-toggler";
 
 export function Nav() {
   return (
-    <nav className="border-b border-border/50 px-6 py-4">
-      <div className="mx-auto flex max-w-5xl items-center justify-between">
+    <nav className="border-b border-border/50 py-4">
+      <div className="mx-auto flex max-w-5xl items-center justify-between px-6">
         <div className="flex items-center gap-6">
           <Link
             href="/"
@@ -34,12 +34,20 @@ export function Nav() {
 
 export function Footer() {
   return (
-    <footer className="border-t border-border/50 px-6 py-8">
-      <div className="mx-auto flex max-w-5xl flex-col items-center justify-between gap-4 sm:flex-row">
+    <footer className="border-t border-border/50 py-8">
+      <div className="mx-auto flex max-w-5xl flex-col items-center justify-between gap-4 px-6 sm:flex-row">
         <span className="text-xs text-muted-foreground">
           projects.ihusam.tech
         </span>
-        <div className="flex items-center gap-4">
+        <div className="flex items-center gap-5">
+          <a
+            href="https://terms.ihusam.tech/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-xs text-muted-foreground transition-colors hover:text-primary"
+          >
+            Terms
+          </a>
           <a
             href="https://www.mohusam.com"
             target="_blank"
